@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Będziesz moją panią">
-	<alias/>
 	<text_author type="solo">Marek Grechuta</text_author>
-	<comment/>
 	<composer type="solo">Marek Grechuta</composer>
 	<artist type="band">Marek Grechuta i Anawa</artist>
-	<translator/>
-	<original_title/>
 	<lyric>
 		<block type="verse">
 			<row important_over="true"><ch a="C"/>Będziesz <ch a="G"/>zbierać <ch a="C"/>kwiaty, <ch a="G"/></row>
@@ -56,9 +52,8 @@
 			<chords>chord positioning</chords>
 		</done>
 		<verificators>
-      <verificator>https://bibliotekapiosenki.pl/utwory/Bedziesz_moja_pania</verificator>
-      <verificator>https://spiewnik.wywrota.pl/marek-grechuta/bedziesz-moja-pania</verificator>
-    </verificators>
+			<verificator>https://bibliotekapiosenki.pl/utwory/Bedziesz_moja_pania</verificator>
+			<verificator>https://spiewnik.wywrota.pl/marek-grechuta/bedziesz-moja-pania</verificator>
+		</verificators>
 	</status>
-	<music_source/>
 </song>
